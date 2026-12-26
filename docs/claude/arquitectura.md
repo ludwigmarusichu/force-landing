@@ -7,10 +7,11 @@ src/app/
   app.ts                  orquesta: puerta de entrada y secciones
   core/content.ts         TODOS los textos, el video y la ruta del PDF
   core/music.service.ts   reproduce el MP3 local
+  core/vault.ts           descifra las entradas
   sections/               intro-gate, opening-crawl, episodes, duality, download
-  shared/                 starfield, saber-divider, holo-player, image-compare
+  shared/                 starfield, saber-divider, holo-player, image-compare, key-modal, dark-lord
 src/styles/               _tokens.scss, _breakpoints.scss
-public/                   fates-sound-cut.mp3 y downloads/ (PDF de entradas)
+public/                   fates-sound-cut.mp3 y downloads/ (entradas cifradas)
 ```
 
 ## Comandos

@@ -11,4 +11,4 @@ Si pide los datos a mano:
 | Carpeta de salida | `dist/force-landing/browser` |
 | Node | 24.x |
 
-El PDF de entradas está protegido con contraseña.
+Las entradas se publican cifradas (`public/downloads/entradas.enc`).

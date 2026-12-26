@@ -76,10 +76,21 @@ export const CONTENT = {
     text: 'Gracias por tu amistad. Con lado oscuro y todo, no te cambiaría ni por el mejor de los maestros. Que la Fuerza te acompañe, siempre.',
   },
 
+  modal: {
+    prompt: 'Ingresa tu nombre (B1)',
+    submit: 'Confirmar',
+    granted: 'Identidad confirmada.',
+    wrong: 'La Fuerza no reconoce ese nombre.',
+    failed: 'No se pudo abrir el holocrón. Inténtalo otra vez.',
+    close: 'Cerrar',
+  },
+
   download: {
     intro: 'Ahora, una última misión que tendrás que aceptar:',
     button: 'Abrir el holocrón',
-    href: 'downloads/sinfonia_de_la_fuerza_entradas.pdf',
+    save: 'Descargar misión',
+    // Archivo cifrado; se genera con scripts/cifrar-entradas.mjs
+    href: 'downloads/entradas.enc',
     fileName: 'sinfonia_de_la_fuerza_entradas.pdf',
   },
 };

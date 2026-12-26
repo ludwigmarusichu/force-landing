@@ -27,14 +27,14 @@ describe('App', () => {
     expect(el.querySelector('main')).toBeNull();
   });
 
-  it('al entrar inicia la música y ofrece el PDF', async () => {
+  it('al entrar inicia la música y pide la clave de las entradas', async () => {
     const { fixture, el } = await render();
     el.querySelector<HTMLButtonElement>('app-intro-gate button')!.click();
     await fixture.whenStable();
 
     expect(music.play).toHaveBeenCalled();
-    const link = el.querySelector<HTMLAnchorElement>('a[download]')!;
-    expect(link.getAttribute('href')).toBe('downloads/sinfonia_de_la_fuerza_entradas.pdf');
+    expect(el.querySelector('app-key-modal dialog input')).not.toBeNull();
+    expect(el.querySelector('a[download]')).toBeNull();
     expect(el.querySelectorAll('app-episodes article').length).toBe(3);
   });
 });
