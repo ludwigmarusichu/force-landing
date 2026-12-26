@@ -1,0 +1,10 @@
+@use '../../../styles/tokens' as *;
+
+button {
+  position: fixed;
+  z-index: 20;
+  right: calc(12px + env(safe-area-inset-right));
+  bottom: calc(12px + env(safe-area-inset-bottom));
+  color: $light;
+  font-size: 0.8rem;
+}

@@ -1,0 +1,30 @@
+@use '../../../styles/tokens' as *;
+
+.gate {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom);
+  text-align: center;
+  background: radial-gradient(circle at 50% 110%, rgb(255 43 58 / 28%), transparent 60%), $space;
+
+  p {
+    max-width: 24ch;
+    margin: 0;
+    color: $light;
+    font-size: clamp(1.4rem, 5.5vmin, 2.4rem);
+  }
+
+  .btn {
+    color: $sith;
+  }
+
+  small {
+    color: $muted;
+  }
+}

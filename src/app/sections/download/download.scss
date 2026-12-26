@@ -1,0 +1,28 @@
+@use '../../../styles/tokens' as *;
+
+.farewell {
+  padding: 64px 24px calc(120px + env(safe-area-inset-bottom));
+  text-align: center;
+  background: radial-gradient(ellipse at 50% 100%, rgb(127 212 255 / 30%), transparent 70%);
+
+  h2 {
+    margin: 0 0 20px;
+    color: #fff;
+    font-size: clamp(2rem, 8vmin, 3.6rem);
+    text-shadow: 0 0 28px $light;
+  }
+
+  p {
+    max-width: 52ch;
+    margin: 0 auto 16px;
+  }
+
+  .sign,
+  .intro {
+    color: $light;
+  }
+
+  .btn {
+    color: $light;
+  }
+}

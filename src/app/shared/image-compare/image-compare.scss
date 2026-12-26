@@ -1,0 +1,108 @@
+@use '../../../styles/tokens' as *;
+
+:host {
+  display: block;
+  text-align: center;
+}
+
+.frame {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: 18px;
+  box-shadow: 0 0 30px rgb(127 212 255 / 25%);
+  cursor: ew-resize;
+  user-select: none;
+  -webkit-user-select: none;
+  // Permite seguir haciendo scroll vertical con el dedo sobre la foto.
+  touch-action: pan-y;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+// Ajuste para que el rostro de ambas fotos coincida.
+.light {
+  transform-origin: 49% 3%;
+  transform: scale(1.065);
+}
+
+.dark {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+}
+
+.handle {
+  position: absolute;
+  top: 50%;
+  left: var(--pos);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #fff;
+  color: $space;
+  translate: -50% -50%;
+  pointer-events: none;
+
+  &::before,
+  &::after {
+    content: '';
+    position: absolute;
+    left: 21px;
+    width: 2px;
+    height: 100vh;
+    background: #fff;
+  }
+
+  &::before {
+    bottom: 100%;
+  }
+
+  &::after {
+    top: 100%;
+  }
+}
+
+.tag {
+  position: absolute;
+  bottom: 12px;
+  padding: 2px 12px;
+  border-radius: 999px;
+  background: rgb(4 4 10 / 75%);
+  font: 700 0.8rem $font-title;
+  pointer-events: none;
+}
+
+.left {
+  left: 12px;
+  color: $sith;
+}
+
+.right {
+  right: 12px;
+  color: $light;
+}
+
+input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.frame:has(input:focus-visible) {
+  outline: 3px solid $gold;
+}
+
+small {
+  color: $muted;
+}

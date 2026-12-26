@@ -1,0 +1,18 @@
+<app-starfield />
+<app-holo-player />
+
+@if (!entered()) {
+  <app-intro-gate (enter)="enter()" />
+} @else {
+  <main>
+    <app-opening-crawl (done)="showStory()" />
+    <div #story>
+      <app-saber-divider />
+      <app-episodes />
+      <app-saber-divider color="#b14bff" />
+      <app-duality />
+      <app-saber-divider color="#3bb8ff" />
+      <app-download />
+    </div>
+  </main>
+}

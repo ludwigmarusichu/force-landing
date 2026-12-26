@@ -1,0 +1,56 @@
+@use 'styles/tokens' as *;
+@import '@fontsource/cinzel/400.css';
+@import '@fontsource/cinzel/700.css';
+@import '@fontsource/pathway-gothic-one/400.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: $space;
+  color: $text;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  font: 400 1.0625rem/1.65 system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: $font-title;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 28px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  background: rgb(4 4 10 / 70%);
+  color: $text;
+  font: 700 0.95rem $font-title;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  cursor: pointer;
+  touch-action: manipulation;
+
+  &:hover {
+    box-shadow: 0 0 22px currentColor;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $gold;
+    outline-offset: 3px;
+  }
+}

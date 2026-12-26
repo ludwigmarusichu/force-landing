@@ -1,0 +1,12 @@
+// Diseñado para iPhone 15 Pro Max (430x932 / 932x430) y PC (1366px o más).
+@mixin desktop {
+  @media (min-width: 1100px) {
+    @content;
+  }
+}
+
+@mixin phone-landscape {
+  @media (orientation: landscape) and (max-height: 500px) {
+    @content;
+  }
+}

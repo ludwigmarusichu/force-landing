@@ -1,0 +1,77 @@
+@use '../../../styles/tokens' as *;
+
+.episodes {
+  display: grid;
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 20px;
+}
+
+// En el iPhone vertical la foto va arriba y el texto debajo.
+article {
+  display: grid;
+  overflow: hidden;
+  border: 1px solid rgb(255 43 58 / 35%);
+  border-radius: 18px;
+  background: linear-gradient(160deg, rgb(255 43 58 / 12%), rgb(4 4 10 / 85%) 60%);
+}
+
+img {
+  display: block;
+  order: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.body {
+  position: relative;
+  align-self: center;
+  padding: 32px 24px;
+}
+
+// Con ancho suficiente: texto y foto lado a lado, alternando.
+@media (min-width: 700px) {
+  article {
+    grid-template-columns: 2fr 3fr;
+  }
+
+  img {
+    order: 0;
+    aspect-ratio: 4 / 3;
+  }
+
+  .image-left {
+    grid-template-columns: 3fr 2fr;
+
+    img {
+      order: -1;
+    }
+  }
+}
+
+.numeral {
+  position: absolute;
+  top: -12px;
+  right: 14px;
+  color: rgb(255 255 255 / 8%);
+  font: 700 7rem $font-title;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 1.7rem;
+
+  small {
+    display: block;
+    color: $sith;
+    font-size: 0.8rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+  }
+}
+
+p {
+  margin: 0;
+}
